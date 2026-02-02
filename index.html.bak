@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Osama Company</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f5efe6;
+        }
+
+        .header {
+            padding: 60px;
+            text-align: center;
+            background: white;
+        }
+
+        .header img {
+            width: 160px;
+            height: 160px;
+            border-radius: 10px;
+            background: #ddd;
+            margin-bottom: 20px;
+        }
+
+        .hero {
+            padding: 40px;
+            background: #28a745;
+            color: white;
+            text-align: center;
+        }
+
+        .section {
+            padding: 30px;
+            background: white;
+            margin: 20px;
+            border-radius: 12px;
+        }
+
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            width: 260px;
+            margin: 10px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+            position: relative;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            background: #ddd;
+        }
+
+        .button {
+            background: #28a745;
+            color: white;
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .capacity {
+            font-weight: bold;
+            color: #28a745;
+            margin-top: -10px;
+            margin-bottom: 10px;
+        }
+    </style>
+
+    <script>
+        function order(id) {
+            let card = document.querySelector(`.products .card:nth-child(${id})`);
+            let name = card.querySelector("h3").innerText;
+
+            let msg = `Hello Osama,
+
+I would like to order:
+
+📦 ${name}
+
+Thank you!`;
+
+            window.location.href = "https://wa.me/15594147316?text=" + encodeURIComponent(msg);
+        }
+    </script>
+</head>
+
+<body>
+
+<div class="header">
+    <img src="images/logo.jpg">
+    <h1>Osama Company</h1>
+</div>
+
+<div class="hero">
+    <h2>Why Choose Osama Company?</h2>
+    <p>We provide high-quality plastic supplies including spoons, cups, plates, and more.</p>
+</div>
+
+<div class="section">
+    <h2>About Us</h2>
+    <p>Osama Company delivers premium plastic products with excellent quality, fast delivery, and trusted service.</p>
+</div>
+
+<div class="section">
+    <h2>Our Products</h2>
+</div>
+
+<div class="products">
+
+<div class="card">
+<img src="images/product1.jpg">
+<h3>PAPER CONTAINER "6 x 6"</h3>
+<p class="capacity">(500pcs)</p>
+<p>Price: $51.99</p>
+<div class="button" onclick="order(1)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product2.jpg">
+<h3>CONTAINER PLASTIC HINGED "6 x 6"</h3>
+<p class="capacity">(300pcs)</p>
+<p>Price: $31.99</p>
+<div class="button" onclick="order(2)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product3.jpg">
+<h3>CLEAR CONTAINER "6 × 6"</h3>
+<p class="capacity">( COMING SOON)</p>
+<p>Price: $****</p>
+<div class="button" onclick="order(3)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product4.jpg">
+<h3>PAPER CONTAINERS" 9 x 6 "</h3>
+<p class="capacity">(200pcs)</p>
+<p>Price: $31.99</p>
+<div class="button" onclick="order(4)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product5.jpg">
+<h3>SANDWICHES & BANANA SPLIT CONTAINER "9 × 5"</h3>
+<p class="capacity">(500pcs)</p>
+<p>Price: $ 70.00</p>
+<div class="button" onclick="order(5)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product6.jpg">
+<h3>PLASTIC CONTAINER " 9×6 "</h3>
+<p class="capacity">(COMING SOON)</p>
+<p>Price: $****</p>
+<div class="button" onclick="order(6)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product7.jpg">
+<h3>PAPER CONTAINER "8 × 8"</h3>
+<p class="capacity">(200pcs)</p>
+<p>Price: $39.99</p>
+<div class="button" onclick="order(7)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product8.jpg">
+<h3>PLASTIC CONTAINER "8 × 8"</h3>
+<p class="capacity">(150pcs)</p>
+<p>Price: $26.99</p>
+<div class="button" onclick="order(8)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product9.jpg">
+<h3>CLEAR CONTAINER "8 × 8"</h3>
+<p class="capacity">(150pcs)</p>
+<p>Price: $26.99</p>
+<div class="button" onclick="order(9)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product10.jpg">
+<h3>PAPER CONTAINER 9x9 3COMPARMENT</h3>
+<p class="capacity">(200pcs)</p>
+<p>Price: $42.99</p>
+<div class="button" onclick="order(10)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product11.jpg">
+<h3>PLASTIC CONTAINER 9x9 3COMPARMENT</h3>
+<p class="capacity">(150pcs)</p>
+<p>Price: $27.99</p>
+<div class="button" onclick="order(11)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product12.jpg">
+<h3>CLEAR CONTAINER 9x9 3COMPARMENT</h3>
+<p class="capacity">(150pcs)</p>
+<p>Price: $28.99</p>
+<div class="button" onclick="order(12)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product13.jpg">
+<h3>PLASTIC CONTAINER 8×8 3COMPARMENT</h3>
+<p class="capacity">(150pcs)</p>
+<p>Price: $26.99</p>
+<div class="button" onclick="order(13)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product14.jpg">
+<h3>PLASTIC CONTAINER 9×9 SINGLE COMPARTMENT</h3>
+<p class="capacity">(150pcs)</p>
+<p>Price: $27.99</p>
+<div class="button" onclick="order(14)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product15.jpg">
+<h3>CLEAR CONTAINER 9×9 SINGLE COMPARTMENT </h3>
+<p class="capacity">(150pcs)</p>
+<p>Price: $27.99</p>
+<div class="button" onclick="order(15)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product16.jpg">
+<h3>PAPER COLD CUP (32) OZ</h3>
+<p class="capacity">(500pcs)</p>
+<p>Price: $46.99</p>
+<div class="button" onclick="order(16)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product17.jpg">
+<h3>PAPER COLD CUP (20) OZ</h3>
+<p class="capacity">(1000pcs)</p>
+<p>Price: $57.49</p>
+<div class="button" onclick="order(17)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product18.jpg">
+<h3>PAPER COLD CUP (16) OZ</h3>
+<p class="capacity">(1000pcs)</p>
+<p>Price: $54.99</p>
+<div class="button" onclick="order(18)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product19.jpg">
+<h3>105mm LIDS FOR 320Z PAPER CUP</h3>
+<p class="capacity">(500pcs)</p>
+<p>Price: $22.99</p>
+<div class="button" onclick="order(19)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product20.jpg">
+<h3>90mm LIDS FOR 10-240Z PAPER CUP</h3>
+<p class="capacity">(1000pcs)</p>
+<p>Price: $24.99</p>
+<div class="button" onclick="order(20)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product21.jpg">
+<h3>2 OZ PORTION CUPS CLEAR</h3>
+<p class="capacity">(2500pcs)</p>
+<p>Price: $19.99</p>
+<div class="button" onclick="order(21)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product22.jpg">
+<h3>2 OZ PORTION LIDS CLEAR</h3>
+<p class="capacity">(2500pcs)</p>
+<p>Price: $21.99</p>
+<div class="button" onclick="order(22)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product23.jpg">
+<h3>SANDWICH WRAP 14×14</h3>
+<p class="capacity">(4000pcs)</p>
+<p>Price: $84.99</p>
+<div class="button" onclick="order(23)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product24.jpg">
+<h3>SANDWICH WRAP 12×12</h3>
+<p class="capacity">(5000pcs)</p>
+<p>Price: $74.99</p>
+<div class="button" onclick="order(24)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product25.jpg">
+<h3>MEDIUM WEIGHT PLASTIC FORK</h3>
+<p class="capacity">(1000pcs)</p>
+<p>Price: $9.99</p>
+<div class="button" onclick="order(25)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product26.jpg">
+<h3>HEAVY WEIGHT PLASTIC FORK WRAPPED</h3>
+<p class="capacity">(1000pcs)</p>
+<p>Price: $21.49</p>
+<div class="button" onclick="order(26)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product27.jpg">
+<h3>MEDIUM WEIGHT PLASTIC SOUP SPOON</h3>
+<p class="capacity">(1000pcs)</p>
+<p>Price: $9.99</p>
+<div class="button" onclick="order(27)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product28.jpg">
+<h3>10.25" GIANT STRAWS</h3>
+<p class="capacity">(1200pcs)</p>
+<p>Price: $13.99</p>
+<div class="button" onclick="order(28)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product29.jpg">
+<h3>7.75" CLEAR STRAIGHT JUMBO STRAWS</h3>
+<p class="capacity">(12000pcs)</p>
+<p>Price: $64.99</p>
+<div class="button" onclick="order(29)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product30.jpg">
+<h3>8" PLASTIC BOBA STRAWS BLACK</h3>
+<p class="capacity">(2400pcs)</p>
+<p>Price: $48.99</p>
+<div class="button" onclick="order(30)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product31.jpg">
+<h3>THANKS BAG</h3>
+<p class="capacity">(1000pcs)</p>
+<p>Price: $19.99</p>
+<div class="button" onclick="order(31)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product32.jpg">
+<h3>CHOICE PULP FIBER 4 CUP CARRIER</h3>
+<p class="capacity">(300pcs)</p>
+<p>Price: $34.99</p>
+<div class="button" onclick="order(32)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product33.jpg">
+<h3>NITRILE DISPOSABLE GLOVES XL 4MIL</h3>
+<p class="capacity">(1000pcs)</p>
+<p>Price: $34.99</p>
+<div class="button" onclick="order(33)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product34.jpg">
+<h3>33 GALLONS TRASH BAGS 33"x39" 1.2MIL</h3>
+<p class="capacity">(100)</p>
+<p>Price: $17.99</p>
+<div class="button" onclick="order(34)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product35.jpg">
+<h3>NEW PRODUCT</h3>
+<p class="capacity">(COMING SOON)</p>
+<p>Price: $****</p>
+<div class="button" onclick="order(35)">Order via WhatsApp</div>
+</div>
+
+<div class="card">
+<img src="images/product36.jpg">
+<h3>NEW PRODUCT</h3>
+<p class="capacity">(COMING SOON)</p>
+<p>Price: $****</p>
+<div class="button" onclick="order(36)">Order via WhatsApp</div>
+</div>
+
+</div>
+
+<div style="text-align:center; padding:25px; font-size:22px; font-weight:bold; color:#28a745;">
+✨ This page was created by 
+<a href="https://wa.me/601168211084?text=Hello" style="color:#000;text-decoration:none;">
+Qaid Al-Haiqi
+</a> ✨
+</div>
+
+</body>
+</html>
